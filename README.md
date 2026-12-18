@@ -4,6 +4,8 @@
 ## Project Description
 NextWord AI is an NLP-based mini project that predicts possible next words for a given sentence using N-gram language models.
 
+🌐 **Live Website:** [ https://nextwordprediction-vivgpbfwac3hm4m7s57pnp.streamlit.app/ ]
+
 ## Features
 - Predicts possible next words.
 - Uses Bigram and Trigram models.
